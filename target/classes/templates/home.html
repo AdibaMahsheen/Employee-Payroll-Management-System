@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Payroll | Home</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" th:href="@{/}">Payroll<span>Desk</span></a>
+    <span class="status">Website foundation</span>
+</header>
+
+<main class="container">
+    <section class="welcome">
+        <p class="eyebrow">EMPLOYEE PAYROLL SYSTEM</p>
+        <h1>A clearer view of your people and payroll.</h1>
+        <p class="intro">
+            Your web application foundation is ready. The management modules
+            will be added in stages without changing the existing console app.
+        </p>
+    </section>
+
+    <section class="module-grid" aria-label="Planned payroll modules">
+        <article class="module-card"><h2>Employees</h2><p>Employee records and job details</p></article>
+        <article class="module-card"><h2>Attendance</h2><p>Workdays and attendance records</p></article>
+        <article class="module-card"><h2>Leave</h2><p>Leave requests and approvals</p></article>
+        <article class="module-card"><h2>Payroll</h2><p>Salary runs, slips, and history</p></article>
+        <article class="module-card"><h2>Reports</h2><p>Payroll summaries and insights</p></article>
+        <article class="module-card"><h2>Access</h2><p>Secure sign-in for administrators</p></article>
+    </section>
+</main>
+</body>
+</html>

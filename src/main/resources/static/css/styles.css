@@ -1,0 +1,96 @@
+:root {
+    color-scheme: light;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #172b4d;
+    background: #f4f7fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.topbar {
+    height: 72px;
+    padding: 0 max(6vw, 24px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    border-bottom: 1px solid #e6ebf2;
+}
+
+.brand {
+    color: #172b4d;
+    font-size: 1.25rem;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.brand span {
+    color: #3478f6;
+}
+
+.status,
+.eyebrow {
+    color: #65758b;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+}
+
+.container {
+    width: min(1080px, 88%);
+    margin: 64px auto;
+}
+
+.welcome {
+    max-width: 680px;
+    margin-bottom: 38px;
+}
+
+.eyebrow {
+    color: #3478f6;
+}
+
+h1 {
+    margin: 12px 0;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    line-height: 1.12;
+}
+
+.intro {
+    max-width: 580px;
+    color: #65758b;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.module-card {
+    min-height: 130px;
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #e6ebf2;
+    border-radius: 12px;
+}
+
+.module-card h2 {
+    margin: 0 0 9px;
+    font-size: 1.05rem;
+}
+
+.module-card p {
+    margin: 0;
+    color: #65758b;
+    line-height: 1.5;
+}
